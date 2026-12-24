@@ -1,4 +1,4 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/30poBfe_)
+
 _**Note to viewer: For the most updated version of the LLM personality stability tool, please visit https://github.com/wsnyder215/LLM-personality-stability-tool.git**_
 
 # Project Name
